@@ -65,7 +65,7 @@ include_directories(
         Bsp/LED
         Bsp/communication
         Bsp/communication/gpio
-        Bsp/communication/OLED
+        Bsp/OLED
         Bsp/utils/software_i2c)
 
 add_definitions(${defines})

@@ -60,15 +60,13 @@ include_directories(
         Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F
         Middlewares/ST/STM32_USB_Device_Library/Core/Inc
         Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc
-        3rdParty/u8g2
-        3rdParty/u8g2/cpp
         3rdParty/ssd1306_simple
-        Bsp/OLED
         UserApp
         Bsp
         Bsp/LED
         Bsp/communication
         Bsp/communication/gpio
+        Bsp/OLED
         Bsp/utils/software_i2c)
 
 add_definitions(-DUSE_HAL_DRIVER -DSTM32F405xx)

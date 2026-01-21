@@ -26,6 +26,7 @@ extern "C"{
 #include "led.hpp"
 #include "pwm.hpp"
 #include "SSD1306_SIMPLE.hpp"
+#include "485.hpp"
 
 #endif
 
